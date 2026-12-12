@@ -1,12 +1,12 @@
 # Security Advisory — Reflected Cross-Site Scripting (XSS) in the `error` parameter of `/admin/modules.php`
 
-> **Identifier:** RSP-2026-001 (provisional internal identifier; no CVE assigned)  
-> **Publication date:** Not published — confidential draft for coordinated disclosure  
-> **Last updated:** November 12, 2026  
+> **Identifier:** CVE-2026-150435 | VDB-456770 | RSP-2026-001  
+> **Publication date:** November 12, 2026  
+> **Last updated:** December 12, 2026  
 > **Severity:** Medium (provisional)  
 > **CVSS:** 6.1 (CVSS v3.1, estimated) — `CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N`  
 > **CWE:** CWE-79 — Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')  
-> **Status:** Confirmed in the laboratory; official source-code equivalence, affected-version scope, and remediation remain unverified
+> **Status:** Publicly disclosed; vendor contacted by VulDB; no vendor response or confirmed fix
 
 ---
 
@@ -16,7 +16,7 @@ A **Reflected Cross-Site Scripting (XSS)** vulnerability was identified and repr
 
 The application passes the URL-supplied value into an error message and subsequently renders it as HTML without sufficient context-aware output encoding. In a controlled test, the HTTP response contained an injected SVG element and the browser executed JavaScript (`alert(document.domain)`). Additional tests demonstrated JavaScript execution, DOM inspection, and a read-only HTTP request to the administrative endpoint within an authenticated session. No exploitation of a third party's session, extraction of confidential data, or modification of settings was demonstrated. The presence of the vulnerable flow in the official distribution still needs to be established through a complete comparison of relevant files. Matching the version string shown by the laboratory to an official release is **not a substitute** for comparing the source code.
 
-**Vendor notification:** Not sent as of this draft, based on the information available during this investigation.
+**Vendor notification:** According to VulDB's acceptance notification, the vendor was contacted regarding CVE-2026-150435 but did not respond. No official fix or remediation has been confirmed as of December 12, 2026.
 
 ---
 
