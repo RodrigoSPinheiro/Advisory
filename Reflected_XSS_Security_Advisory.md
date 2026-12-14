@@ -293,32 +293,36 @@ This literal search is only a starting point. Parameter order may vary and value
 
 | Date | Event |
 |---|---|
-| November 12, 2026 | Reflected XSS evidence gathered, source code reviewed, and controlled `fetch()`/DOM PoCs performed in the laboratory |
-| November 12, 2026 | Existence of the official v3.3.0 rev 16825 release identified; source-code equivalence remains unverified |
-| November 12, 2026 | CVSS v3.1 score of 6.1 (Medium) recorded as a provisional triage estimate |
-| Not sent | Initial vendor notification |
-| Pending | Vendor confirmation and validation against the official release |
-| Pending | Potential CVE request/reservation, if applicable |
-| Pending | Fix availability |
-| Not published | Public advisory |
+| November 12, 2026 | Reflected XSS evidence gathered, source code reviewed, and controlled JavaScript execution, `fetch()`, and DOM manipulation PoCs successfully performed in an authorized laboratory environment. |
+| November 12, 2026 | The tested installation was identified as modified eCommerce Shopsoftware v3.3.0 rev 16825. Complete source-code equivalence with the official distribution remains unverified. |
+| November 12, 2026 | Preliminary CVSS v3.1 score of 6.1 (Medium) documented by the researcher. |
+| Date not disclosed | According to VulDB, the vendor was contacted regarding the vulnerability but did not respond. |
+| December 11, 2026 | VulDB confirmed acceptance of submission #1093755 and assigned the identifiers VDB-456770 and CVE-2026-150435. |
+| December 12, 2026 | Security advisory updated with the assigned CVE identifier and public disclosure status. |
+| Pending | Independent verification of the complete affected-version scope and official source-code equivalence. |
+| Not confirmed | Official vendor patch or remediation availability. |
 
 ---
 
 ## 14. Vendor Communication
 
-- **Vendor:** modified eCommerce Shopsoftware project (verify the official contact before sending).
-- **Channel used:** None as of this draft.
-- **Initial notification date:** Not sent.
-- **Response status:** Not applicable.
-- **Vendor statement:** Not available.
+- **Vendor:** modified eCommerce Shopsoftware project.
+- **Disclosure coordination:** VulDB.
+- **Submission reference:** #1093755.
+- **Vulnerability identifiers:** CVE-2026-150435 / VDB-456770.
+- **Vendor notification:** According to VulDB's acceptance notification, the vendor was contacted before the disclosure.
+- **Notification date:** Not disclosed by VulDB.
+- **Vendor response status:** No response reported by VulDB.
+- **Vendor statement:** No official statement has been confirmed.
+- **Remediation status:** No official fix has been verified as of December 12, 2026.
 
-The notification should clearly state that the finding was reproduced in a modified laboratory installation and request verification against the corresponding official source code.
+The vulnerability was reproduced in an authorized laboratory environment running a modified installation. Complete equivalence with the official source code and the full scope of affected versions remain subject to independent verification.
 
 ---
 
 ## 15. Credits
 
-The vulnerability was identified and documented by **Rodrigo da Silva Pinheiro** during authorized laboratory research. No vendor notification has been recorded as of this draft.
+The vulnerability was identified and documented by **Rodrigo da Silva Pinheiro** during authorized laboratory research. According to VulDB, the vendor was contacted but did not respond.
 
 - **Researcher:** Rodrigo da Silva Pinheiro
 - **Organization:** Independent authorized laboratory research (no organizational affiliation claimed for this finding)
