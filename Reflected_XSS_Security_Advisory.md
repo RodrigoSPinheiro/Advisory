@@ -372,21 +372,30 @@ According to VulDB, the vendor was contacted regarding CVE-2026-150435 but did n
 
 ## 17. Revision History
 
-| Version | Date | Change |
+| Version | Date | Changes |
 |---|---|---|
-| 0.1 (draft) | November 12, 2026 | Initial technical draft based on laboratory testing and source-code review |
-| 0.2 (draft) | November 12, 2026 | Added provisional CVSS v3.1 classification (6.1), official-release reference, and explicit source-code-equivalence caveats |
-| 0.3 (draft) | November 12, 2026 | Added `fetch()` and DOM PoCs, session attributes, screenshots, and researcher identification |
-| 0.4 (English translation) | November 12, 2026 | Full English translation; technical observations, caveats, and 19-section structure preserved |
+| 0.1 (Draft) | November 12, 2026 | Initial technical advisory based on laboratory testing and source-code analysis. |
+| 0.2 (Draft) | November 12, 2026 | Added preliminary CVSS v3.1 assessment (6.1 Medium), official-release references, and source-code equivalence limitations. |
+| 0.3 (Draft) | November 12, 2026 | Added JavaScript execution, authenticated `fetch()` requests, DOM inspection, session cookie analysis, and supporting screenshots. |
+| 0.4 (English Translation) | November 12, 2026 | Translated the complete security advisory into English while preserving its technical findings and 19-section structure. |
+| 1.0 (Public Disclosure) | December 11, 2026 | Recorded VulDB acceptance, assigned identifiers CVE-2026-150435 and VDB-456770, and updated the disclosure status and vendor communication information. |
+| 1.1 (Documentation Update) | December 14, 2026 | Updated the advisory references, disclosure timeline, researcher attribution, and supporting documentation. |
 
-### Outstanding Checks Before Public Disclosure
+### Outstanding Research and Validation Items
 
-1. **Official source-code equivalence:** Compare the original distribution's `admin/modules.php` for v3.3.0 rev 16825 against the laboratory, including `admin/includes/classes/message_stack.php` and `admin/includes/header.php`. Record local changes and, where useful, hashes/diffs.
-2. **Authentication prerequisites:** In the authorized environment, verify unauthenticated behavior and lower-privilege roles, clearly distinguishing attacker privileges from victim privileges.
-3. **Impact and CVSS:** Confirm what information and operations could be accessible to JavaScript running in an administrative victim's browser, without accessing third-party information. Reassess C/I metrics if appropriate.
-4. **Affected versions and fix:** Check earlier and later releases and patches; do not assume the entire 3.3.0 line is vulnerable.
-5. **Coordinated disclosure:** Confirm the vendor's security contact, record notification and response, and only then update the timeline, status, and possible CVE request.
-6. **Researcher details:** Add contact and profile information only with the researcher's approval.
+The following items remain relevant after public disclosure:
+
+- **Official source-code equivalence:** Verify the vulnerable code path against the official distribution of modified eCommerce Shopsoftware, particularly `admin/modules.php`, `admin/includes/classes/message_stack.php`, and `admin/includes/header.php`.
+
+- **Affected versions:** Independently validate the affected-version scope. The laboratory testing confirmed the vulnerability in an installation identifying itself as v3.3.0 rev 16825.
+
+- **Authentication requirements:** Confirm the minimum victim privileges necessary to trigger the vulnerability, distinguishing them from the attacker's required privileges.
+
+- **CVSS assessment:** Maintain the researcher's preliminary CVSS v3.1 assessment of 6.1 (Medium), while distinguishing it from the VulDB classification.
+
+- **Vendor remediation:** Monitor official vendor communications, patches, and security updates related to CVE-2026-150435.
+
+- **Evidence maintenance:** Preserve the proof-of-concept screenshots and technical references associated with the public disclosure.
 
 ---
 
