@@ -322,16 +322,24 @@ The vulnerability was reproduced in an authorized laboratory environment running
 
 ## 15. Credits
 
-The vulnerability was identified and documented by **Rodrigo da Silva Pinheiro** during authorized laboratory research. According to VulDB, the vendor was contacted but did not respond.
+This vulnerability was independently identified, analyzed, and documented by **Rodrigo da Silva Pinheiro (Sn0k7)** during authorized security research.
+
+The research involved source-code analysis, controlled exploitation, proof-of-concept development, impact validation, and responsible vulnerability disclosure.
+
+The vulnerability was accepted by VulDB and assigned **CVE-2026-150435 (VDB-456770)**.
+
+According to VulDB, the vendor was contacted regarding the vulnerability but did not respond.
 
 - **Researcher:** Rodrigo da Silva Pinheiro
-- **Organization:** Independent authorized laboratory research (no organizational affiliation claimed for this finding)
-- **Contact:** Not provided — complete before disclosure
-- **Profile:** Not provided
+- **Researcher Alias:** Sn0k7
+- **Contact: rodrigo13329@gmail.com
+- **Organization:** Independent Security Researcher
+- **GitHub:** https://github.com/RodrigoSPinheiro
+- **Security Advisory:** https://github.com/RodrigoSPinheiro/Advisory/blob/main/Reflected_XSS_Security_Advisory.md
 
 ### Acknowledgments
 
-[Optional — to be completed by the researcher.]
+Special thanks to **RedScan Academy** and instructors **Carlos and Smith** for sharing their knowledge and guidance during the Vulnerability Disclosure training, which contributed to the development of this research.
 
 ---
 
@@ -409,6 +417,6 @@ This information does not authorize unauthorized access, disruption of services,
 
 ## 19. Contact
 
-- **Email:** Not provided — insert the researcher's approved contact
+- **Email:** rodrigo13329@gmail.com
 - **Website:** Not provided
 - **PGP key:** Not provided
