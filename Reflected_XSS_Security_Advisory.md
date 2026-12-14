@@ -337,15 +337,36 @@ The vulnerability was identified and documented by **Rodrigo da Silva Pinheiro**
 
 ## 16. References
 
-- [MITRE CWE-79](https://cwe.mitre.org/data/definitions/79.html)
-- [MITRE CAPEC-591](https://capec.mitre.org/data/definitions/591.html)
-- [OWASP Cross Site Scripting Prevention Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Cross_Site_Scripting_Prevention_Cheat_Sheet.html)
-- [modified eCommerce Shopsoftware project](https://www.modified-shop.org/)
-- [Official modified eCommerce Shopsoftware download](https://www.modified-shop.org/download) (v3.3.0 rev 16825 release reference)
-- [Official change history — changeset 16825](https://trac.modified-shop.org/changeset/16825)
-- [FIRST — CVSS v3.1 Specification](https://www.first.org/cvss/v3.1/specification-document)
-- [FIRST — CVSS v3.1 Examples](https://www.first.org/cvss/v3.1/examples)
-- **Vendor advisory / CVE / NVD / patch:** None identified or verified for this finding; add only after confirmation.
+### Vulnerability Records
+
+- **CVE Record — CVE-2026-150435:** https://www.cve.org/CVERecord?id=CVE-2026-150435
+- **NVD (NIST) — CVE-2026-150435:** https://nvd.nist.gov/vuln/detail/CVE-2026-150435
+- **VulDB — VDB-456770:** https://vuldb.com/vuln/456770
+- **CVE Details — CVE-2026-150435:** https://www.cvedetails.com/cve/CVE-2026-150435/
+
+### Research and Proof of Concept
+
+- **Researcher's Security Advisory:** https://github.com/RodrigoSPinheiro/Advisory/blob/main/Reflected_XSS_Security_Advisory.md
+- **Proof-of-Concept Evidence:** https://github.com/RodrigoSPinheiro/Advisory/tree/main/evidence
+
+### Vulnerability Classification and Security Guidance
+
+- **MITRE CWE-79 — Cross-Site Scripting (XSS):** https://cwe.mitre.org/data/definitions/79.html
+- **MITRE CAPEC-591 — Reflected XSS:** https://capec.mitre.org/data/definitions/591.html
+- **OWASP Cross Site Scripting Prevention Cheat Sheet:** https://cheatsheetseries.owasp.org/cheatsheets/Cross_Site_Scripting_Prevention_Cheat_Sheet.html
+- **FIRST CVSS v3.1 Specification:** https://www.first.org/cvss/v3.1/specification-document
+- **FIRST CVSS v3.1 Examples:** https://www.first.org/cvss/v3.1/examples
+
+### Affected Software References
+
+- **modified eCommerce Shopsoftware — Official Website:** https://www.modified-shop.org/
+- **Official Software Downloads:** https://www.modified-shop.org/download
+- **Official Changeset 16825:** https://trac.modified-shop.org/changeset/16825
+- **Official GitHub Releases:** https://github.com/modified-shop/modified-shop/releases
+
+### Vendor Remediation Status
+
+According to VulDB, the vendor was contacted regarding CVE-2026-150435 but did not respond. No vendor-confirmed fix specifically addressing this vulnerability has been independently verified in this advisory.
 
 ---
 
